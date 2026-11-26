@@ -10,7 +10,7 @@ const Footer: React.FC = (): React.ReactElement => {
       margin: 10
     }}>
       <p>
-        Version: 3.2
+        Version: 3.3
       </p>
     </div>
   );
